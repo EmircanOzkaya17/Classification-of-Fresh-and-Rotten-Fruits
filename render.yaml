@@ -1,0 +1,14 @@
+# Render Blueprint: Dashboard → New → Blueprint → bu repoyu seç → Apply.
+# Web uygulaması web/ klasöründe; Docker imajı oradaki Dockerfile ile derlenir.
+services:
+  - type: web
+    name: freshcheck
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    dockerContext: ./web
+    dockerfilePath: ./web/Dockerfile
+    buildFilter:
+      paths:
+        - web/**
