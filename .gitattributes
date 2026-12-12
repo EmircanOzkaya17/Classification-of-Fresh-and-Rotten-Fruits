@@ -1,0 +1,12 @@
+# Satır sonlarını depoda LF olarak tut (Windows'ta çalışma kopyası yine CRLF olabilir)
+* text=auto
+
+# Model dosyaları büyük: Git LFS ile sakla
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.pth  filter=lfs diff=lfs merge=lfs -text
+
+# İkili dosyalar
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

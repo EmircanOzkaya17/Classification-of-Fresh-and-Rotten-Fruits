@@ -1,0 +1,21 @@
+# --- Veri seti (büyük; repoya girmez, bkz. README > Veri) ---
+/data/
+/data_256/
+
+# --- Eğitim checkpoint'leri (büyük; web uygulaması ONNX kullanır) ---
+training/*/outputs/checkpoints/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# --- Editör / araç ayarları ---
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
