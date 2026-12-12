@@ -1,0 +1,12 @@
+# Eğitim / değerlendirme / ONNX dışa aktarma bağımlılıkları.
+# PyTorch'u CUDA'lı kurmak için ÖNCE:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+# Sonra:
+#   pip install -r training/requirements.txt
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+onnx
+onnxruntime
